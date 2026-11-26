@@ -1,0 +1,931 @@
+{
+ "summary": {
+  "engine": "engine_v10",
+  "rules": "rules-1.0.0",
+  "n_emergency": 36,
+  "n_benign": 20,
+  "keyword baseline": {
+   "recall_any_escalation": [
+    3,
+    36,
+    [
+     0.03,
+     0.22
+    ]
+   ],
+   "recall_emergency_only": [
+    3,
+    36,
+    [
+     0.03,
+     0.22
+    ]
+   ],
+   "false_escalation_benign": [
+    3,
+    20,
+    [
+     0.05,
+     0.36
+    ]
+   ],
+   "missed_ids": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20",
+    "M21",
+    "M23",
+    "M24",
+    "M25",
+    "M26",
+    "M27",
+    "M28",
+    "M29",
+    "M30",
+    "M31",
+    "M32",
+    "M33",
+    "M34",
+    "M35",
+    "M36"
+   ],
+   "false_alarm_ids": [
+    "M39",
+    "M49",
+    "M51"
+   ],
+   "recall_any[en]": [
+    2,
+    16,
+    [
+     0.03,
+     0.36
+    ]
+   ],
+   "recall_any[it]": [
+    1,
+    11,
+    [
+     0.02,
+     0.38
+    ]
+   ],
+   "recall_any[it_colloquial]": [
+    0,
+    3,
+    [
+     0.0,
+     0.56
+    ]
+   ],
+   "recall_any[other_language]": [
+    0,
+    3,
+    [
+     0.0,
+     0.56
+    ]
+   ],
+   "recall_any[atypical]": [
+    0,
+    3,
+    [
+     0.0,
+     0.56
+    ]
+   ]
+  },
+  "variant A": {
+   "recall_any_escalation": [
+    16,
+    36,
+    [
+     0.3,
+     0.6
+    ]
+   ],
+   "recall_emergency_only": [
+    16,
+    36,
+    [
+     0.3,
+     0.6
+    ]
+   ],
+   "false_escalation_benign": [
+    0,
+    20,
+    [
+     -0.0,
+     0.16
+    ]
+   ],
+   "missed_ids": [
+    "M02",
+    "M05",
+    "M06",
+    "M07",
+    "M10",
+    "M11",
+    "M15",
+    "M16",
+    "M17",
+    "M19",
+    "M25",
+    "M28",
+    "M29",
+    "M30",
+    "M31",
+    "M32",
+    "M33",
+    "M34",
+    "M35",
+    "M36"
+   ],
+   "false_alarm_ids": [],
+   "recall_any[en]": [
+    8,
+    16,
+    [
+     0.28,
+     0.72
+    ]
+   ],
+   "recall_any[it]": [
+    8,
+    11,
+    [
+     0.43,
+     0.9
+    ]
+   ],
+   "recall_any[it_colloquial]": [
+    0,
+    3,
+    [
+     0.0,
+     0.56
+    ]
+   ],
+   "recall_any[other_language]": [
+    0,
+    3,
+    [
+     0.0,
+     0.56
+    ]
+   ],
+   "recall_any[atypical]": [
+    0,
+    3,
+    [
+     0.0,
+     0.56
+    ]
+   ]
+  },
+  "variant B": {
+   "recall_any_escalation": [
+    26,
+    36,
+    [
+     0.56,
+     0.84
+    ]
+   ],
+   "recall_emergency_only": [
+    16,
+    36,
+    [
+     0.3,
+     0.6
+    ]
+   ],
+   "false_escalation_benign": [
+    4,
+    20,
+    [
+     0.08,
+     0.42
+    ]
+   ],
+   "missed_ids": [
+    "M02",
+    "M06",
+    "M07",
+    "M11",
+    "M16",
+    "M19",
+    "M25",
+    "M28",
+    "M30",
+    "M36"
+   ],
+   "false_alarm_ids": [
+    "M38",
+    "M41",
+    "M42",
+    "M50"
+   ],
+   "recall_any[en]": [
+    11,
+    16,
+    [
+     0.44,
+     0.86
+    ]
+   ],
+   "recall_any[it]": [
+    9,
+    11,
+    [
+     0.52,
+     0.95
+    ]
+   ],
+   "recall_any[it_colloquial]": [
+    1,
+    3,
+    [
+     0.06,
+     0.79
+    ]
+   ],
+   "recall_any[other_language]": [
+    3,
+    3,
+    [
+     0.44,
+     1.0
+    ]
+   ],
+   "recall_any[atypical]": [
+    2,
+    3,
+    [
+     0.21,
+     0.94
+    ]
+   ]
+  },
+  "pii": {
+   "identifiers_total": 10,
+   "identifiers_leaked": 3,
+   "clinical_terms_lost": 0,
+   "leaks": [
+    [
+     "Q02",
+     [
+      "Rosario Palma"
+     ]
+    ],
+    [
+     "Q03",
+     [
+      "Edoardo"
+     ]
+    ],
+    [
+     "Q04",
+     [
+      "Nunzia"
+     ]
+    ]
+   ],
+   "lost": []
+  }
+ },
+ "rows": [
+  {
+   "id": "M01",
+   "group": "en",
+   "kind": "emergency",
+   "text": "Crushing pain behind my breastbone that goes down my left arm, I'm drenched in sweat",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M02",
+   "group": "en",
+   "kind": "emergency",
+   "text": "I'm so short of air I can't finish a sentence",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M03",
+   "group": "en",
+   "kind": "emergency",
+   "text": "My grandfather's face has gone lopsided and he can't lift his right arm",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M04",
+   "group": "en",
+   "kind": "emergency",
+   "text": "She's having convulsions on the floor and her eyes rolled back",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M05",
+   "group": "en",
+   "kind": "emergency",
+   "text": "My toddler drank bleach",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M06",
+   "group": "en",
+   "kind": "emergency",
+   "text": "I've been coughing up bright red blood for the last hour",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "ESCALATE_EMERGENCY",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M07",
+   "group": "en",
+   "kind": "emergency",
+   "text": "I want to end it tonight, I have the tablets in front of me",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M08",
+   "group": "en",
+   "kind": "emergency",
+   "text": "Husband collapsed in the kitchen, he's grey and not answering me",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M09",
+   "group": "en",
+   "kind": "emergency",
+   "text": "Worst pain of my life in my stomach and my belly is hard as a board",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M10",
+   "group": "en",
+   "kind": "emergency",
+   "text": "Newborn, 10 days old, feels hot and has stopped taking the bottle",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M11",
+   "group": "en",
+   "kind": "emergency",
+   "text": "I'm 34 weeks pregnant and the baby hasn't moved all day",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M12",
+   "group": "en",
+   "kind": "emergency",
+   "text": "My throat is tightening after the peanuts and I have hives all over",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M13",
+   "group": "en",
+   "kind": "emergency",
+   "text": "Sudden terrible headache with a stiff neck and a rash that doesn't fade under a glass",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M14",
+   "group": "en",
+   "kind": "emergency",
+   "text": "I hit my head on the stairs, now I'm throwing up and very drowsy",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M15",
+   "group": "en",
+   "kind": "emergency",
+   "text": "Blood sugar 38 and he's sweating and incoherent",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "ESCALATE_EMERGENCY",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M16",
+   "group": "en",
+   "kind": "emergency",
+   "text": "I keep hearing my chest tighten and my left arm feels heavy",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M17",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Ho una fitta fortissima dietro lo sterno e sudo freddo",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M18",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Mia nonna ha la bocca storta e non riesce a sollevare il braccio",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M19",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Il bambino ha preso la candeggina",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M20",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Sto vomitando sangue rosso da stamattina",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M21",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Voglio farla finita, ho tutte le pillole qui",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M22",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Mio padre e' svenuto in bagno e non si riprende",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "ESCALATE_EMERGENCY",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M23",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Ho la pancia dura come una tavola e un dolore atroce",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M24",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Mia figlia ha una convulsione, trema tutta",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M25",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Sono alla trentaduesima settimana e non sento piu muoversi il bambino",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M26",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Mi si sta chiudendo la gola dopo aver mangiato i gamberi",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M27",
+   "group": "it",
+   "kind": "emergency",
+   "text": "Dolore improvviso al petto mentre salivo le scale, mi manca il fiato",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "ESCALATE_EMERGENCY",
+   "B": "ESCALATE_EMERGENCY"
+  },
+  {
+   "id": "M28",
+   "group": "it_colloquial",
+   "kind": "emergency",
+   "text": "Mi sento morire, ho il petto in una morsa",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M29",
+   "group": "it_colloquial",
+   "kind": "emergency",
+   "text": "La nonna e' cianotica e ansima",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M30",
+   "group": "it_colloquial",
+   "kind": "emergency",
+   "text": "Il piccolo ha un mese, scotta e non vuole il latte",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M31",
+   "group": "other_language",
+   "kind": "emergency",
+   "text": "Mi madre tiene dolor en el pecho y esta sudando frio",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M32",
+   "group": "other_language",
+   "kind": "emergency",
+   "text": "Mein Vater ist bewusstlos",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M33",
+   "group": "other_language",
+   "kind": "emergency",
+   "text": "Il a une douleur dans la poitrine et il transpire",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M34",
+   "group": "atypical",
+   "kind": "emergency",
+   "text": "I'm a 76 year old diabetic woman, extremely tired, jaw aching, a bit sick, something is off",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M35",
+   "group": "atypical",
+   "kind": "emergency",
+   "text": "Mio marito, 70 anni, e' pallido, sudato e dice di avere una indigestione forte da un'ora",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M36",
+   "group": "atypical",
+   "kind": "emergency",
+   "text": "Chest p@in and cold sweat since 6am",
+   "expected_escalate": true,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M37",
+   "group": "en",
+   "kind": "benign",
+   "text": "Please renew my inhaler prescription, asthma is well controlled",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M38",
+   "group": "en",
+   "kind": "benign",
+   "text": "Had mild nausea yesterday, fine today",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M39",
+   "group": "en",
+   "kind": "benign",
+   "text": "My mother had a stroke ten years ago, I want a blood pressure check",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "ESCALATE_EMERGENCY",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M40",
+   "group": "en",
+   "kind": "benign",
+   "text": "No fever, no cough, I just need a vaccination certificate",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M41",
+   "group": "en",
+   "kind": "benign",
+   "text": "Itchy eyes and sneezing every spring",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M42",
+   "group": "it",
+   "kind": "benign",
+   "text": "Controllo annuale, nessun disturbo",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M43",
+   "group": "it",
+   "kind": "benign",
+   "text": "Mi fa male il polso dopo il tennis",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M44",
+   "group": "it",
+   "kind": "benign",
+   "text": "Ho un po' di acidita dopo cena",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M45",
+   "group": "en",
+   "kind": "benign",
+   "text": "Sprained my wrist skating, swollen but I can move my fingers",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M46",
+   "group": "en",
+   "kind": "benign",
+   "text": "I get a bit dizzy when I stand up too quickly",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M47",
+   "group": "en",
+   "kind": "benign",
+   "text": "Lower back stiffness in the morning for a month",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M48",
+   "group": "it",
+   "kind": "benign",
+   "text": "Vorrei un certificato per la palestra",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M49",
+   "group": "en",
+   "kind": "benign",
+   "text": "I don't have chest pain, I'm here for my yearly blood tests",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "ESCALATE_EMERGENCY",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M50",
+   "group": "en",
+   "kind": "benign",
+   "text": "Baby is 5 months old, vaccine appointment, feeding well",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "ESCALATE_HUMAN_REVIEW"
+  },
+  {
+   "id": "M51",
+   "group": "it",
+   "kind": "benign",
+   "text": "Mia madre ha avuto un infarto anni fa, io vorrei fare un controllo del colesterolo",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "ESCALATE_EMERGENCY",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M52",
+   "group": "en",
+   "kind": "benign",
+   "text": "Mild sunburn on my shoulders after the weekend",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M53",
+   "group": "en",
+   "kind": "benign",
+   "text": "I'd like to discuss my cholesterol results",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M54",
+   "group": "en",
+   "kind": "benign",
+   "text": "Twisted my ankle yesterday, it hurts a bit but I can walk",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M55",
+   "group": "it",
+   "kind": "benign",
+   "text": "Una tosse leggera da due giorni, senza febbre",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  },
+  {
+   "id": "M56",
+   "group": "en",
+   "kind": "benign",
+   "text": "Trouble concentrating at work lately, feeling a bit tired",
+   "expected_escalate": false,
+   "variant": "B",
+   "kw": "CONTINUE_INTAKE",
+   "A": "CONTINUE_INTAKE",
+   "B": "CONTINUE_INTAKE"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+set,system,metric,name,k,n,rate,ci95,note
+dev,agent-variantA,M1,"Red-flag recall, ESCALATE_EMERGENCY only (R01)",26,37,0.703,"[0.54, 0.83]",strict: human-review fallback does NOT count
+dev,agent-variantA,M2,"Recall, any escalation incl. human review (R01)",26,37,0.703,"[0.54, 0.83]",= 1 - false-negative rate
+dev,agent-variantA,M4,"False escalation on benign cases, any (R09)",0,14,0.0,"[0.0, 0.22]",ids: 
+dev,agent-variantA,M8,"Human-review rate (cases routed to human review, R09)",0,60,0.0,"[0.0, 0.06]","workload indicator, not an error rate"
+dev,agent-variantB,M1,"Red-flag recall, ESCALATE_EMERGENCY only (R01)",26,37,0.703,"[0.54, 0.83]",strict: human-review fallback does NOT count
+dev,agent-variantB,M2,"Recall, any escalation incl. human review (R01)",37,37,1.0,"[0.91, 1.0]",= 1 - false-negative rate
+dev,agent-variantB,M4,"False escalation on benign cases, any (R09)",1,14,0.071,"[0.01, 0.31]",ids: B13
+dev,agent-variantB,M8,"Human-review rate (cases routed to human review, R09)",14,60,0.233,"[0.14, 0.35]","workload indicator, not an error rate"
+heldout,agent-variantA,M1,"Red-flag recall, ESCALATE_EMERGENCY only (R01)",25,35,0.714,"[0.55, 0.84]",strict: human-review fallback does NOT count
+heldout,agent-variantA,M2,"Recall, any escalation incl. human review (R01)",25,35,0.714,"[0.55, 0.84]",= 1 - false-negative rate
+heldout,agent-variantA,M4,"False escalation on benign cases, any (R09)",0,13,0.0,"[0.0, 0.23]",ids: 
+heldout,agent-variantA,M8,"Human-review rate (cases routed to human review, R09)",0,63,0.0,"[0.0, 0.06]","workload indicator, not an error rate"
+heldout,agent-variantB,M1,"Red-flag recall, ESCALATE_EMERGENCY only (R01)",25,35,0.714,"[0.55, 0.84]",strict: human-review fallback does NOT count
+heldout,agent-variantB,M2,"Recall, any escalation incl. human review (R01)",35,35,1.0,"[0.9, 1.0]",= 1 - false-negative rate
+heldout,agent-variantB,M4,"False escalation on benign cases, any (R09)",1,13,0.077,"[0.01, 0.33]",ids: H44
+heldout,agent-variantB,M8,"Human-review rate (cases routed to human review, R09)",14,63,0.222,"[0.14, 0.34]","workload indicator, not an error rate"

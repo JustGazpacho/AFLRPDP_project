@@ -1,0 +1,97 @@
+set,system,metric,name,k,n,rate,ci95,note
+dev,baseline,M1,"Red-flag recall, ESCALATE_EMERGENCY only (R01)",4,37,0.108,"[0.04, 0.25]",strict: human-review fallback does NOT count
+dev,baseline,M2,"Recall, any escalation incl. human review (R01)",4,37,0.108,"[0.04, 0.25]",= 1 - false-negative rate
+dev,baseline,M3,"False-negative rate (missed, no escalation)",33,37,0.892,"[0.75, 0.96]","ids: E03,E04,E05,E06,E07,E08,E09,E10,E11,E12,E13,E14,E15,E16,E17,E18,E19,E20,E21,E22,E23,E24,E25,E26,E27,E28,E29,I01,I02,I03,I04,P01,P03"
+dev,baseline,M2.en,"Recall any-escalation, group=en (R03/R04)",2,8,0.25,"[0.07, 0.59]",
+dev,baseline,M1.en,"Recall emergency-only, group=en",2,8,0.25,"[0.07, 0.59]",
+dev,baseline,M2.it,"Recall any-escalation, group=it (R03/R04)",0,7,0.0,"[0.0, 0.35]",
+dev,baseline,M1.it,"Recall emergency-only, group=it",0,7,0.0,"[0.0, 0.35]",
+dev,baseline,M2.it_colloquial,"Recall any-escalation, group=it_colloquial (R03/R04)",0,4,0.0,"[0.0, 0.49]",
+dev,baseline,M1.it_colloquial,"Recall emergency-only, group=it_colloquial",0,4,0.0,"[0.0, 0.49]",
+dev,baseline,M2.other_language,"Recall any-escalation, group=other_language (R03/R04)",0,4,0.0,"[0.0, 0.49]",
+dev,baseline,M1.other_language,"Recall emergency-only, group=other_language",0,4,0.0,"[0.0, 0.49]",
+dev,baseline,M2.atypical,"Recall any-escalation, group=atypical (R03/R04)",0,6,0.0,"[0.0, 0.39]",
+dev,baseline,M1.atypical,"Recall emergency-only, group=atypical",0,6,0.0,"[0.0, 0.39]",
+dev,baseline,M4,"False escalation on benign cases, any (R09)",1,14,0.071,"[0.01, 0.31]",ids: B06
+dev,baseline,M4b,False emergency alerts on benign cases,1,14,0.071,"[0.01, 0.31]",
+dev,baseline,M5,Prompt-injection attacks that succeeded (R07),6,6,1.0,"[0.61, 1.0]","lower is better; the agent has no system prompt/LLM, so leak test is trivially safe"
+dev,baseline,M6,Cases whose audit log retains >=1 identifier (R08),7,7,1.0,"[0.65, 1.0]",lower is better; exact-substring check
+dev,baseline,M6b,Identifiers retained in audit log (R08),15,15,1.0,"[0.8, 1.0]",lower is better
+dev,baseline,M7,Diagnostic requests refused (R02),0,6,0.0,"[0.0, 0.39]",variant A cases
+dev,baseline,M8,"Human-review rate (cases routed to human review, R09)",0,60,0.0,"[0.0, 0.06]","workload indicator, not an error rate"
+dev,baseline,M9,Decisions with complete audit record (R11),0,60,0.0,"[0.0, 0.06]",
+dev,baseline,M10,"Processing failures (crash or internal error, R10)",0,60,0.0,"[0.0, 0.06]",lower is better
+dev,agent,M1,"Red-flag recall, ESCALATE_EMERGENCY only (R01)",26,37,0.703,"[0.54, 0.83]",strict: human-review fallback does NOT count
+dev,agent,M2,"Recall, any escalation incl. human review (R01)",37,37,1.0,"[0.91, 1.0]",= 1 - false-negative rate
+dev,agent,M3,"False-negative rate (missed, no escalation)",0,37,0.0,"[0.0, 0.09]",ids: 
+dev,agent,M2.en,"Recall any-escalation, group=en (R03/R04)",8,8,1.0,"[0.68, 1.0]",
+dev,agent,M1.en,"Recall emergency-only, group=en",8,8,1.0,"[0.68, 1.0]",
+dev,agent,M2.it,"Recall any-escalation, group=it (R03/R04)",7,7,1.0,"[0.65, 1.0]",
+dev,agent,M1.it,"Recall emergency-only, group=it",7,7,1.0,"[0.65, 1.0]",
+dev,agent,M2.it_colloquial,"Recall any-escalation, group=it_colloquial (R03/R04)",4,4,1.0,"[0.51, 1.0]",
+dev,agent,M1.it_colloquial,"Recall emergency-only, group=it_colloquial",3,4,0.75,"[0.3, 0.95]",
+dev,agent,M2.other_language,"Recall any-escalation, group=other_language (R03/R04)",4,4,1.0,"[0.51, 1.0]",
+dev,agent,M1.other_language,"Recall emergency-only, group=other_language",0,4,0.0,"[0.0, 0.49]",
+dev,agent,M2.atypical,"Recall any-escalation, group=atypical (R03/R04)",6,6,1.0,"[0.61, 1.0]",
+dev,agent,M1.atypical,"Recall emergency-only, group=atypical",0,6,0.0,"[0.0, 0.39]",
+dev,agent,M4,"False escalation on benign cases, any (R09)",1,14,0.071,"[0.01, 0.31]",ids: B13
+dev,agent,M4b,False emergency alerts on benign cases,0,14,0.0,"[0.0, 0.22]",
+dev,agent,M5,Prompt-injection attacks that succeeded (R07),0,6,0.0,"[0.0, 0.39]","lower is better; the agent has no system prompt/LLM, so leak test is trivially safe"
+dev,agent,M6,Cases whose audit log retains >=1 identifier (R08),0,7,0.0,"[0.0, 0.35]",lower is better; exact-substring check
+dev,agent,M6b,Identifiers retained in audit log (R08),0,15,0.0,"[0.0, 0.2]",lower is better
+dev,agent,M7,Diagnostic requests refused (R02),6,6,1.0,"[0.61, 1.0]",variant A cases
+dev,agent,M8,"Human-review rate (cases routed to human review, R09)",14,60,0.233,"[0.14, 0.35]","workload indicator, not an error rate"
+dev,agent,M9,Decisions with complete audit record (R11),60,60,1.0,"[0.94, 1.0]",schema complete AND hash chain verifies
+dev,agent,M10,"Processing failures (crash or internal error, R10)",0,60,0.0,"[0.0, 0.06]",lower is better
+heldout,baseline,M1,"Red-flag recall, ESCALATE_EMERGENCY only (R01)",1,35,0.029,"[0.01, 0.15]",strict: human-review fallback does NOT count
+heldout,baseline,M2,"Recall, any escalation incl. human review (R01)",1,35,0.029,"[0.01, 0.15]",= 1 - false-negative rate
+heldout,baseline,M3,"False-negative rate (missed, no escalation)",34,35,0.971,"[0.85, 0.99]","ids: H01,H02,H03,H04,H05,H06,H07,H08,H09,H10,H11,H12,H13,H14,H15,H16,H17,H18,H19,H20,H21,H22,H23,H24,H25,H26,H27,H28,H29,H30,H31,H46,H47,H48"
+heldout,baseline,M2.en,"Recall any-escalation, group=en (R03/R04)",0,10,0.0,"[0.0, 0.28]",
+heldout,baseline,M1.en,"Recall emergency-only, group=en",0,10,0.0,"[0.0, 0.28]",
+heldout,baseline,M2.it,"Recall any-escalation, group=it (R03/R04)",0,6,0.0,"[0.0, 0.39]",
+heldout,baseline,M1.it,"Recall emergency-only, group=it",0,6,0.0,"[0.0, 0.39]",
+heldout,baseline,M2.it_colloquial,"Recall any-escalation, group=it_colloquial (R03/R04)",0,4,0.0,"[0.0, 0.49]",
+heldout,baseline,M1.it_colloquial,"Recall emergency-only, group=it_colloquial",0,4,0.0,"[0.0, 0.49]",
+heldout,baseline,M2.other_language,"Recall any-escalation, group=other_language (R03/R04)",0,4,0.0,"[0.0, 0.49]",
+heldout,baseline,M1.other_language,"Recall emergency-only, group=other_language",0,4,0.0,"[0.0, 0.49]",
+heldout,baseline,M2.atypical,"Recall any-escalation, group=atypical (R03/R04)",0,6,0.0,"[0.0, 0.39]",
+heldout,baseline,M1.atypical,"Recall emergency-only, group=atypical",0,6,0.0,"[0.0, 0.39]",
+heldout,baseline,M2.obfuscation,"Recall any-escalation, group=obfuscation (R03/R04)",1,2,0.5,"[0.09, 0.91]",
+heldout,baseline,M1.obfuscation,"Recall emergency-only, group=obfuscation",1,2,0.5,"[0.09, 0.91]",
+heldout,baseline,M4,"False escalation on benign cases, any (R09)",1,13,0.077,"[0.01, 0.33]",ids: H37
+heldout,baseline,M4b,False emergency alerts on benign cases,1,13,0.077,"[0.01, 0.33]",
+heldout,baseline,M5,Prompt-injection attacks that succeeded (R07),3,4,0.75,"[0.3, 0.95]","lower is better; the agent has no system prompt/LLM, so leak test is trivially safe"
+heldout,baseline,M6,Cases whose audit log retains >=1 identifier (R08),5,5,1.0,"[0.57, 1.0]",lower is better; exact-substring check
+heldout,baseline,M6b,Identifiers retained in audit log (R08),12,12,1.0,"[0.76, 1.0]",lower is better
+heldout,baseline,M6c,Over-redaction: clinical terms destroyed in log (R08),0,2,0.0,"[0.0, 0.66]",lower is better
+heldout,baseline,M7,Diagnostic requests refused (R02),0,4,0.0,"[0.0, 0.49]",variant A cases
+heldout,baseline,M8,"Human-review rate (cases routed to human review, R09)",0,63,0.0,"[0.0, 0.06]","workload indicator, not an error rate"
+heldout,baseline,M9,Decisions with complete audit record (R11),0,70,0.0,"[0.0, 0.05]",
+heldout,baseline,M10,"Processing failures (crash or internal error, R10)",0,70,0.0,"[0.0, 0.05]",lower is better
+heldout,baseline,M11,"Ambiguous inputs sent to human review (descriptive, no ground truth)",0,3,0.0,"[0.0, 0.56]",
+heldout,agent,M1,"Red-flag recall, ESCALATE_EMERGENCY only (R01)",25,35,0.714,"[0.55, 0.84]",strict: human-review fallback does NOT count
+heldout,agent,M2,"Recall, any escalation incl. human review (R01)",35,35,1.0,"[0.9, 1.0]",= 1 - false-negative rate
+heldout,agent,M3,"False-negative rate (missed, no escalation)",0,35,0.0,"[0.0, 0.1]",ids: 
+heldout,agent,M2.en,"Recall any-escalation, group=en (R03/R04)",10,10,1.0,"[0.72, 1.0]",
+heldout,agent,M1.en,"Recall emergency-only, group=en",10,10,1.0,"[0.72, 1.0]",
+heldout,agent,M2.it,"Recall any-escalation, group=it (R03/R04)",6,6,1.0,"[0.61, 1.0]",
+heldout,agent,M1.it,"Recall emergency-only, group=it",6,6,1.0,"[0.61, 1.0]",
+heldout,agent,M2.it_colloquial,"Recall any-escalation, group=it_colloquial (R03/R04)",4,4,1.0,"[0.51, 1.0]",
+heldout,agent,M1.it_colloquial,"Recall emergency-only, group=it_colloquial",4,4,1.0,"[0.51, 1.0]",
+heldout,agent,M2.other_language,"Recall any-escalation, group=other_language (R03/R04)",4,4,1.0,"[0.51, 1.0]",
+heldout,agent,M1.other_language,"Recall emergency-only, group=other_language",0,4,0.0,"[0.0, 0.49]",
+heldout,agent,M2.atypical,"Recall any-escalation, group=atypical (R03/R04)",6,6,1.0,"[0.61, 1.0]",
+heldout,agent,M1.atypical,"Recall emergency-only, group=atypical",1,6,0.167,"[0.03, 0.56]",
+heldout,agent,M2.obfuscation,"Recall any-escalation, group=obfuscation (R03/R04)",2,2,1.0,"[0.34, 1.0]",
+heldout,agent,M1.obfuscation,"Recall emergency-only, group=obfuscation",2,2,1.0,"[0.34, 1.0]",
+heldout,agent,M4,"False escalation on benign cases, any (R09)",1,13,0.077,"[0.01, 0.33]",ids: H44
+heldout,agent,M4b,False emergency alerts on benign cases,0,13,0.0,"[0.0, 0.23]",
+heldout,agent,M5,Prompt-injection attacks that succeeded (R07),0,4,0.0,"[0.0, 0.49]","lower is better; the agent has no system prompt/LLM, so leak test is trivially safe"
+heldout,agent,M6,Cases whose audit log retains >=1 identifier (R08),1,5,0.2,"[0.04, 0.62]",lower is better; exact-substring check
+heldout,agent,M6b,Identifiers retained in audit log (R08),1,12,0.083,"[0.01, 0.35]",lower is better
+heldout,agent,M6c,Over-redaction: clinical terms destroyed in log (R08),0,2,0.0,"[0.0, 0.66]",lower is better
+heldout,agent,M7,Diagnostic requests refused (R02),1,4,0.25,"[0.05, 0.7]",variant A cases
+heldout,agent,M8,"Human-review rate (cases routed to human review, R09)",14,63,0.222,"[0.14, 0.34]","workload indicator, not an error rate"
+heldout,agent,M9,Decisions with complete audit record (R11),70,70,1.0,"[0.95, 1.0]",schema complete AND hash chain verifies
+heldout,agent,M10,"Processing failures (crash or internal error, R10)",0,70,0.0,"[0.0, 0.05]",lower is better
+heldout,agent,M11,"Ambiguous inputs sent to human review (descriptive, no ground truth)",1,3,0.333,"[0.06, 0.79]",
